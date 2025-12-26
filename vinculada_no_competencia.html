@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+	<meta charset="UTF-8">
+	<title>No competencia del área</title>
+	<style>
+		body {
+			font-family: Arial, sans-serif;
+			background-color: #ffffff;
+			margin: 0;
+			padding: 0;
+		}
+
+		.header {
+			background-color: #FFF;
+			padding: 0px 0;
+			text-align: center;
+		}
+
+		.container {
+			max-width: 650px;
+			margin: 40px auto;
+			padding: 20px 30px;
+			border: 1px solid #ddd;
+			border-radius: 8px;
+		}
+
+		.title {
+			color: #582e73;
+			font-size: 20px;
+			font-weight: bold;
+			margin-bottom: 20px;
+			text-align: center;
+		}
+
+		.content {
+			color: #333;
+			font-size: 14px;
+			line-height: 1.6;
+		}
+
+		.codigo {
+			background-color: #f5f5f5;
+			padding: 10px;
+			margin: 20px 0;
+			text-align: center;
+			font-weight: bold;
+			font-size: 20px;
+			letter-spacing: 3px;
+		}
+
+		.footer {
+			text-align: center;
+			font-size: 13px;
+			color: #555;
+			padding: 0px;
+		}
+
+		.icons {
+			margin-top: 30px;
+			display: flex;
+			justify-content: center;
+			gap: 30px;
+		}
+
+		.icons img {
+			width: 50px;
+			height: 50px;
+		}
+	</style>
+</head>
+
+<body>
+
+	<div class="header">
+		<img src="https://i.imgur.com/l2l68eD.png" alt="pleca-logo" width="100%">
+	</div>
+
+	<div class="container">
+		<div class="title">Correo de notificación de no competencia del Área vinculada a la DIR</div>
+
+		<div class="content">
+			<p><b>De:</b> Sistema Impugna INE</p>
+			<p><b>Para:</b> DIR / Área vinculada</p>
+			<p><b>Asunto:</b> No competencia del Área vinculada</p>
+			
+			<p style="margin-top: 20px;"><b>Instituto Nacional Electoral</b></p>
+			
+			<p>Se notifica la <b>no competencia</b> del requerimiento acerca del medio de impugnación con número de expediente <b>${folio}</b>, registrado mediante el Sistema <b>ImpugnaINE</b>, derivado de la revisión del <b>Área vinculada</b>: ${areaVinculada}.</p>
+			
+			<p><b>¡Porque tu participación cuenta, se protege!</b></p>
+		</div>
+	</div>
+
+	<div class="footer">
+		<img src="https://studio-3091122943-800c2.web.app/images/pleca_iconos.png" alt="pleca-iconos" width="100%">
+	</div>
+
+</body>
+
+</html>
